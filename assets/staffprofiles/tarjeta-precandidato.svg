@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" style="font-family: -apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif;">
+  <defs>
+    
+    <filter id="card-shadow" x="-5%" y="-15%" width="110%" height="145%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#4f46e5" flood-opacity="0.08" />
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.04" />
+    </filter>
+
+    
+    <filter id="label-shadow" x="-10%" y="-20%" width="120%" height="150%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#4f46e5" flood-opacity="0.06" />
+    </filter>
+
+    
+    <clipPath id="avatar-main-clip">
+      <circle cx="148" cy="374" r="52" />
+    </clipPath>
+    <clipPath id="avatar-recruiter-clip">
+      <circle cx="638" cy="374" r="28" />
+    </clipPath>
+    <clipPath id="flag-clip">
+      <circle cx="234" cy="414" r="13" />
+    </clipPath>
+  </defs>
+
+  
+  <g id="candidate-card" filter="url(#card-shadow)">
+    <rect x="64" y="290" width="1152" height="168" rx="22" fill="#ffffff" />
+  </g>
+
+  
+  <g id="card-content">
+    
+    
+    <g id="main-avatar">
+      <circle cx="148" cy="374" r="52" fill="#f1f5f9" />
+      <g clip-path="url(#avatar-main-clip)">
+        <circle cx="148" cy="364.5" r="16" fill="#94a3b8" />
+        <path d="M114 416 C114 383, 182 383, 182 416 Z" fill="#94a3b8" />
+      </g>
+      <circle cx="148" cy="374" r="51.5" fill="none" stroke="#e2e8f0" stroke-width="1" />
+    </g>
+
+    
+    <text x="218" y="343" font-size="25" font-weight="700" fill="#111827" letter-spacing="-0.3">María Fernanda López</text>
+
+    
+    <g id="ai-badge" transform="translate(514, 333)">
+      <path d="M0,-14 L4,-11 L10,-10 L11,-4 L14,0 L11,4 L10,10 L4,11 L0,14 L-4,11 L-10,10 L-11,4 L-14,0 L-11,-4 L-10,-10 L-4,-11 Z" fill="#0f172a" />
+      <text x="0" y="3.5" font-size="9.5" font-weight="800" fill="#ffffff" text-anchor="middle" letter-spacing="0.3">AI</text>
+    </g>
+
+    
+    <g id="role-info" transform="translate(221, 365)">
+      <path d="M2 18V4a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1v14M12 8h5a1 1 0 0 1 1 1v9M0 18h20M5 7h2M8 7h2M5 11h2M8 11h2M14 12h2M14 15h2" stroke="#6b7280" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+      <text x="32" y="16" font-size="21" font-weight="400" fill="#4b5563">Senior Product Designer</text>
+    </g>
+
+    
+    <g id="country-info">
+      <g clip-path="url(#flag-clip)">
+        <rect x="221" y="401" width="8.7" height="26" fill="#006847" />
+        <rect x="229.7" y="401" width="8.6" height="26" fill="#ffffff" />
+        <rect x="238.3" y="401" width="8.7" height="26" fill="#ce1126" />
+        <circle cx="234" cy="414" r="2.2" fill="#8c6239" />
+      </g>
+      <circle cx="234" cy="414" r="13" fill="none" stroke="#e5e7eb" stroke-width="1" />
+      <text x="255" y="421" font-size="21" font-weight="400" fill="#4b5563">México</text>
+    </g>
+
+    
+    <g id="recruiter-info">
+      <circle cx="638" cy="374" r="28" fill="#f1f5f9" />
+      <g clip-path="url(#avatar-recruiter-clip)">
+        <circle cx="638" cy="368.8" r="8.8" fill="#94a3b8" />
+        <path d="M619 397 C619 379.5, 657 379.5, 657 397 Z" fill="#94a3b8" />
+      </g>
+      <circle cx="638" cy="374" r="27.5" fill="none" stroke="#e2e8f0" stroke-width="1" />
+      <text x="678" y="381" font-size="21" font-weight="500" fill="#1f2937">Camila Hernández</text>
+    </g>
+
+    
+    <g id="tags-group">
+      
+      <rect x="881" y="355" width="52" height="38" rx="10" fill="#fce7f3" />
+      <text x="907" y="380" font-size="18" font-weight="700" fill="#be185d" text-anchor="middle">UX</text>
+
+      
+      <rect x="945" y="355" width="90" height="38" rx="10" fill="#eff6ff" />
+      <text x="990" y="380" font-size="18" font-weight="700" fill="#1d4ed8" text-anchor="middle">Remoto</text>
+    </g>
+
+    
+    <text x="1072" y="381" font-size="20" font-weight="400" fill="#6b7280">dic 04, 2026</text>
+
+  </g>
+
+  
+  <g id="annotations">
+    
+    
+    <g filter="url(#label-shadow)">
+      <rect x="44" y="176" width="144" height="40" rx="20" fill="#f5f3ff" stroke="#ffffff" stroke-width="1.5" />
+      <text x="116" y="202" font-size="17" font-weight="600" fill="#1e293b" text-anchor="middle">Foto de perfil</text>
+    </g>
+    <path d="M116 216 L116 322 Q116 330 124 330 L134 330" fill="none" stroke="#9896d8" stroke-width="2" />
+    <circle cx="134" cy="330" r="4.5" fill="#9896d8" />
+
+    
+    <g filter="url(#label-shadow)">
+      <rect x="233" y="156" width="232" height="40" rx="20" fill="#f5f3ff" stroke="#ffffff" stroke-width="1.5" />
+      <text x="349" y="182" font-size="17" font-weight="600" fill="#1e293b" text-anchor="middle">Nombre del candidato</text>
+    </g>
+    <line x1="306" y1="196" x2="306" y2="313" stroke="#9896d8" stroke-width="2" />
+    <circle cx="306" cy="313" r="4.5" fill="#9896d8" />
+
+    
+    <g filter="url(#label-shadow)">
+      <rect x="496" y="191" width="124" height="40" rx="20" fill="#f5f3ff" stroke="#ffffff" stroke-width="1.5" />
+      <text x="558" y="217" font-size="17" font-weight="600" fill="#1e293b" text-anchor="middle">Medalla IA</text>
+    </g>
+    <path d="M561 231 L561 323 Q561 331 553 331 L536 331" fill="none" stroke="#9896d8" stroke-width="2" />
+    <circle cx="536" cy="331" r="4.5" fill="#9896d8" />
+
+    
+    <g filter="url(#label-shadow)">
+      <rect x="674" y="175" width="218" height="40" rx="20" fill="#f5f3ff" stroke="#ffffff" stroke-width="1.5" />
+      <text x="783" y="201" font-size="17" font-weight="600" fill="#1e293b" text-anchor="middle">Reclutador asignado</text>
+    </g>
+    <line x1="731" y1="215" x2="731" y2="352" stroke="#9896d8" stroke-width="2" />
+    <circle cx="731" cy="352" r="4.5" fill="#9896d8" />
+
+    
+    <g filter="url(#label-shadow)">
+      <rect x="1020" y="191" width="198" height="40" rx="20" fill="#f5f3ff" stroke="#ffffff" stroke-width="1.5" />
+      <text x="1119" y="217" font-size="17" font-weight="600" fill="#1e293b" text-anchor="middle">Fecha de inclusión</text>
+    </g>
+    <line x1="1126" y1="231" x2="1126" y2="352" stroke="#9896d8" stroke-width="2" />
+    <circle cx="1126" cy="352" r="4.5" fill="#9896d8" />
+
+    
+    <g filter="url(#label-shadow)">
+      <rect x="313" y="492" width="154" height="40" rx="20" fill="#f5f3ff" stroke="#ffffff" stroke-width="1.5" />
+      <text x="390" y="518" font-size="17" font-weight="600" fill="#1e293b" text-anchor="middle">Rol / posición</text>
+    </g>
+    <line x1="366" y1="492" x2="366" y2="394" stroke="#9896d8" stroke-width="2" />
+    <circle cx="366" cy="394" r="4.5" fill="#9896d8" />
+
+    
+    <g filter="url(#label-shadow)">
+      <rect x="268" y="550" width="76" height="40" rx="20" fill="#f5f3ff" stroke="#ffffff" stroke-width="1.5" />
+      <text x="306" y="576" font-size="17" font-weight="600" fill="#1e293b" text-anchor="middle">País</text>
+    </g>
+    <path d="M268 570 L244 570 Q234 570 234 560 L234 434" fill="none" stroke="#9896d8" stroke-width="2" />
+    <circle cx="234" cy="434" r="4.5" fill="#9896d8" />
+
+    
+    <g filter="url(#label-shadow)">
+      <rect x="909" y="514" width="78" height="40" rx="20" fill="#f5f3ff" stroke="#ffffff" stroke-width="1.5" />
+      <text x="948" y="540" font-size="17" font-weight="600" fill="#1e293b" text-anchor="middle">Tags</text>
+    </g>
+    
+    <path d="M948 514 L948 475 L917 475 Q907 475 907 465 L907 401" fill="none" stroke="#9896d8" stroke-width="2" />
+    <circle cx="907" cy="401" r="4.5" fill="#9896d8" />
+    
+    <path d="M948 475 L980 475 Q990 475 990 465 L990 401" fill="none" stroke="#9896d8" stroke-width="2" />
+    <circle cx="990" cy="401" r="4.5" fill="#9896d8" />
+
+  </g>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 420">
+  <rect width="300" height="420" fill="#145849"/>
+  <rect x="13" y="13" width="274" height="394" rx="13" fill="none" stroke="#fff9e9" stroke-width="2" opacity=".5"/>
+  <g fill="#fff9e9" font-family="Arial,sans-serif" text-anchor="middle" font-weight="bold" letter-spacing="3">
+    <text x="150" y="65" font-size="21">CARTA 01</text>
+    <text x="150" y="367" font-size="19">DORSO</text>
+  </g>
+  <circle cx="150" cy="210" r="103" fill="#f5b939" opacity=".22"/>
+  <g transform="translate(150 210)" fill="#f5b939">
+    <g id="leaf"><path d="M0 -12 Q-37 -46 0 -88 Q37 -46 0 -12"/></g>
+    <use href="#leaf" transform="rotate(45)"/>
+    <use href="#leaf" transform="rotate(90)"/>
+    <use href="#leaf" transform="rotate(135)"/>
+    <use href="#leaf" transform="rotate(180)"/>
+    <use href="#leaf" transform="rotate(225)"/>
+    <use href="#leaf" transform="rotate(270)"/>
+    <use href="#leaf" transform="rotate(315)"/>
+    <circle r="17" fill="#fff9e9"/>
+  </g>
+</svg>

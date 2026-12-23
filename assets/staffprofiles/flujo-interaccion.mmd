@@ -1,0 +1,72 @@
+---
+config:
+  theme: base
+  htmlLabels: false
+  fontFamily: "Arial, Helvetica, sans-serif"
+  themeVariables:
+    background: "#ffffff"
+    fontFamily: "Helvetica Neue, Arial, sans-serif"
+    fontSize: "16px"
+    textColor: "#1e2a44"
+    lineColor: "#64748b"
+    edgeLabelBackground: "#ffffff"
+  flowchart:
+    curve: monotoneX
+    nodeSpacing: 28
+    rankSpacing: 24
+    padding: 10
+    diagramPadding: 12
+  themeCSS: |
+    .flowchart-link { stroke-width: 1.15px; }
+    .label, .edgeLabel { font-family: Arial, Helvetica, sans-serif; }
+    .edgeLabel { font-size: 14px; }
+    .nodeLabel > tspan:first-of-type { font-weight: 650; }
+---
+flowchart LR
+    accTitle: Diseño del flujo de interacción de Staff Profiles
+    accDescr: Dos formas de incorporar candidatos convergen en el perfil profesional. Ese perfil y los requisitos de una posición alimentan el matching. El seguimiento de la asignación lleva al rechazo o a la contratación. Si queda alguna vacante, se vuelve al matching.
+
+    A("LinkedIn Extension<br/>Importar perfil")
+    B("Draft Candidate<br/>Revisar y aprobar")
+    C("Candidate Invitation<br/>Invitar a registrarse")
+    D("Candidate Registration<br/>Carga manual<br/>o parsing de CV")
+    E("Candidate Profile<br/>Perfil profesional")
+    F("Create Position<br/>Cliente, rol<br/>y requisitos")
+    G("Position Detail<br/>Matching y candidatos<br/>sugeridos")
+    H("Candidate in Position<br/>Asignación<br/>de candidato")
+    I("Steps, Interviews<br/>& Comments<br/>Seguimiento y evaluación")
+    J{"Resultado"}
+    K("Hired")
+    L("Rejected")
+    M{"¿Vacantes<br/>cubiertas?"}
+    N("Position Covered")
+
+    A --> B
+    B -->|Aprobar| E
+    C --> D
+    D --> E
+
+    E --> G
+    F --> G
+    G -->|Asignar candidato| H
+    H --> I
+    I --> J
+
+    J -->|Contratado| K
+    J -->|No avanza| L
+
+    K --> M
+    M -->|Sí| N
+    M -->|No| G
+
+    classDef entry fill:#eef4ff,stroke:#0869ee,color:#1e2a44
+    classDef screen fill:#ffffff,stroke:#bfd2f7,color:#1e2a44
+    classDef decision fill:#f3f6fb,stroke:#7895c5,color:#1e2a44
+    classDef success fill:#eaf8ee,stroke:#41a765,color:#1f5131
+    classDef reject fill:#fdeeee,stroke:#d65b5b,color:#6d2b2b
+
+    class A,C entry
+    class B,D,E,F,G,H,I screen
+    class J,M decision
+    class K,N success
+    class L reject

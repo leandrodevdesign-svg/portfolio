@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="es-UY">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description"
+    content="UI Card Deck, un mazo para diseñar interfaces en equipo. Leandro Fernández y Julieta Mossian, 1950Labs. Edición impresa y taller en Campus Party Uruguay.">
+  <meta name="theme-color" content="#f7f5ee">
+  <title>UI Card Deck — Leandro Fernández</title>
+  <link rel="preload" href="assets/fonts/maison-neue-book.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/maison-neue-bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="project-page.css">
+  <script src="section-theme.js" defer></script>
+  <script src="floating-cards.js" defer></script>
+</head>
+
+<body id="inicio">
+  <a class="skip" href="#contenido">Ir al contenido</a>
+  <header class="site-header wrap">
+    <a class="brand" href="index.html" aria-label="Leandro Fernández, inicio del portfolio">
+      <span class="mark" aria-hidden="true">LF</span>
+      <span class="brand-label">Leandro Fernández</span>
+    </a>
+    <nav aria-label="Navegación principal">
+      <a href="index.html#ui-card-deck">Volver al portfolio</a>
+      <a class="social" href="https://www.linkedin.com/in/leandrofernandezuiux">LinkedIn</a>
+    </nav>
+  </header>
+
+  <main class="wrap project-page" id="contenido" tabindex="-1">
+    <section class="case-cover" data-section-theme="paper" aria-labelledby="case-title">
+      <div class="case-cover-grid">
+        <div>
+          <p class="chapter-kicker meta">1950Labs · Uruguay · 2022–2024</p>
+          <h1 class="case-title-long" id="case-title">UI Card Deck</h1>
+          <p class="case-subtitle">Un mazo de cartas para diseñar interfaces en equipo.</p>
+          <p class="case-lede">Junto a Julieta Mossian diseñé una herramienta que permite pensar la estructura de una
+            web o aplicación utilizando cartas con componentes de interfaz. El proyecto comenzó en 2022 y, dos años más
+            tarde, produjimos una edición física que llevamos a un taller de diseño de experiencia de usuario en Campus
+            Party Uruguay.</p>
+        </div>
+        <figure class="case-figure">
+          <img src="assets/ui-card-deck/ui-card-deck-mockup.webp" width="2000" height="1600"
+            alt="Mockup de la caja y las cartas de UI Card Deck" fetchpriority="high" decoding="async">
+          <figcaption>Visualización de la caja y las cartas de UI Card Deck.</figcaption>
+        </figure>
+      </div>
+      <nav class="chapter-index case-index" aria-label="Secciones del caso">
+        <a href="#proyecto">El proyecto</a>
+        <a href="#primera-version">Versión de 2022</a>
+        <a href="#uso">Cómo se utiliza</a>
+        <a href="#edicion">Edición de 2024</a>
+        <a href="#taller">Campus Party</a>
+        <a href="#materiales">Materiales</a>
+      </nav>
+    </section>
+
+    <section class="section" id="proyecto" data-section-theme="paper" aria-labelledby="proyecto-titulo">
+      <header class="chapter-head">
+        <h2 class="section-title" id="proyecto-titulo">Una herramienta para conversar sobre interfaces</h2>
+        <div class="case-text">
+          <p>En las primeras reuniones de un proyecto de software, parte del trabajo consiste en entender qué necesita
+            hacer una persona dentro de la aplicación. Muchas veces una conversación entre clientes, diseñadores y
+            desarrolladores resulta demasiado abstracta si todavía no existe una interfaz que todos puedan ver.</p>
+          <p>El UI Card Deck nació para facilitar ese momento. Cada carta representa un componente o una acción, como un
+            buscador, un mapa, un formulario, un carrito de compras o el inicio de sesión. Las cartas se pueden
+            combinar, ordenar y conectar sobre una mesa para discutir funcionalidades y construir los primeros
+            recorridos de usuario.</p>
+        </div>
+      </header>
+      <figure class="floating-preview deck-preview">
+        <div class="floating-scene" aria-hidden="true">
+          <div class="floating-card">
+            <div class="floating-spin">
+              <img src="assets/ui-card-deck/35-dashboard.jpg" width="1000" height="1500" alt="Carta Dashboard nº 35"
+                loading="lazy" decoding="async">
+              <img src="assets/ui-card-deck/00-dorso.webp" width="1000" height="1500"
+                alt="Dorso de UI Card Deck con la marca de 1950Labs" loading="lazy" decoding="async">
+            </div>
+          </div>
+          <div class="floating-card">
+            <div class="floating-spin">
+              <img src="assets/ui-card-deck/13-map.jpg" width="1000" height="1500" alt="Carta Map nº 13" loading="lazy"
+                decoding="async">
+              <img src="assets/ui-card-deck/00-dorso.webp" width="1000" height="1500"
+                alt="Dorso de UI Card Deck con la marca de 1950Labs" loading="lazy" decoding="async">
+            </div>
+          </div>
+        </div>
+        <figcaption>
+          <span>Dashboard n.º 35 y Map n.º 13 · Dorso común de 1950Labs</span>
+          <button type="button" hidden>Pausar giro</button>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section class="section" id="primera-version" data-section-theme="ink" aria-labelledby="primera-version-titulo">
+      <header class="chapter-head">
+        <h2 class="section-title" id="primera-version-titulo">La primera versión</h2>
+        <div class="case-text">
+          <p>La primera edición del mazo, realizada en 2022 junto a Julieta Mossian, reúne 61 cartas. Diseñamos un
+            lenguaje visual en blanco y negro a partir de wireframes simples, con componentes que pueden aparecer en
+            productos digitales de distintos tipos.</p>
+          <p>El mazo distingue dos familias. Las cartas de componentes representan vistas o secciones de una interfaz.
+            Las de acción muestran cómo interactúa el usuario con ellas.</p>
+          <p>Con la colaboración de Juan More, publicamos las cartas en JPG y PDF en el repositorio de 1950Labs. También
+            preparamos un manual bilingüe para organizar sesiones de ideación y definir el alcance de un proyecto.</p>
+        </div>
+      </header>
+      <div class="deck-grid deck-manual">
+        <img src="assets/ui-card-deck/portada.png" width="1272" height="1800" alt="Portada del manual original de 2022"
+          loading="lazy" decoding="async">
+        <img src="assets/ui-card-deck/tipos-de-cartas.png" width="1272" height="1800"
+          alt="Página del manual que explica los tipos de cartas" loading="lazy" decoding="async">
+      </div>
+    </section>
+
+    <section class="section" id="uso" data-section-theme="paper" aria-labelledby="uso-titulo">
+      <header class="chapter-head">
+        <h2 class="section-title" id="uso-titulo">Cómo se utiliza</h2>
+        <div class="case-text">
+          <p>Los participantes parten de un problema concreto. Seleccionan las cartas que pueden ayudar a resolverlo,
+            las disponen sobre una superficie y completan sus propuestas con dibujos o anotaciones.</p>
+          <p>Para diseñar una experiencia de compra, por ejemplo, pueden conectar el catálogo con una ficha de producto,
+            el carrito y la selección de un método de pago. Durante la discusión pueden cambiar el recorrido, agregar
+            pasos o eliminar elementos que no aporten.</p>
+          <p>El manual también propone revisar la viabilidad de las ideas considerando plazos, presupuesto y alcance. El
+            resultado de la dinámica sirve como punto de partida para el trabajo de diseño posterior.</p>
+        </div>
+      </header>
+      <div class="deck-grid deck-exercise">
+        <img src="assets/ui-card-deck/20240809_140418.png" width="1200" height="1600"
+          alt="Participantes utilizando cartas sobre papel en el taller" loading="lazy" decoding="async">
+        <img src="assets/ui-card-deck/ejercicio.png" width="1272" height="1800"
+          alt="Dorso de UI Card Deck con la marca de 1950Labs" loading="lazy" decoding="async">
+      </div>
+    </section>
+
+    <section class="section" id="edicion" data-section-theme="ink" aria-labelledby="edicion-titulo">
+      <header class="chapter-head">
+        <h2 class="section-title" id="edicion-titulo">Una nueva edición en 2024</h2>
+        <div class="case-text">
+          <p>Con motivo de Campus Party Uruguay, retomamos el proyecto y revisamos los componentes del mazo. La nueva
+            colección incluía 50 diseños de anverso numerados, con componentes como navegación, formularios, chat,
+            estadísticas, mapas, tableros y comercio electrónico.</p>
+          <p>En cada carta mantuvimos el nombre, el número y el wireframe del componente en posiciones fijas. Esto
+            permite identificar cada carta rápidamente, incluso cuando hay varias dispuestas sobre la mesa.</p>
+        </div>
+      </header>
+      <div class="deck-grid deck-cards">
+        <img src="assets/ui-card-deck/03-calendar.jpg" width="1000" height="1500" alt="Calendar nº 03" loading="lazy"
+          decoding="async">
+        <img src="assets/ui-card-deck/06-home.jpg" width="1000" height="1500" alt="Home nº 06" loading="lazy"
+          decoding="async">
+        <img src="assets/ui-card-deck/10-pricing.jpg" width="1000" height="1500" alt="Pricing nº 10" loading="lazy"
+          decoding="async">
+        <img src="assets/ui-card-deck/14-form.jpg" width="1000" height="1500" alt="Form nº 14" loading="lazy"
+          decoding="async">
+        <img src="assets/ui-card-deck/22-board.jpg" width="1000" height="1500" alt="Board nº 22" loading="lazy"
+          decoding="async">
+        <img src="assets/ui-card-deck/24-chat.jpg" width="1000" height="1500" alt="Chat nº 24" loading="lazy"
+          decoding="async">
+        <img src="assets/ui-card-deck/33-statistics.jpg" width="1000" height="1500" alt="Statistics nº 33"
+          loading="lazy" decoding="async">
+        <img src="assets/ui-card-deck/39-login-sign-up.jpg" width="1000" height="1500" alt="Login / Sign Up nº 39"
+          loading="lazy" decoding="async">
+      </div>
+      <div class="deck-grid deck-print">
+        <div class="case-text">
+          <h3 class="case-subheading">La edición impresa</h3>
+          <p>Además de revisar las cartas, trabajé en el diseño de una caja específica y en la preparación de sus
+            materiales de impresión. El producto físico tiene cartas de esquinas redondeadas, anversos claros y un dorso
+            negro con la marca de 1950Labs.</p>
+          <p>En esta etapa colaboré con Elisa Olascoaga en la revisión de los componentes y con Martina Musso en la
+            coordinación de la impresión. La edición estuvo lista en julio de 2024.</p>
+        </div>
+        <div class="deck-grid deck-product">
+          <img src="assets/ui-card-deck/caja-impresa.jpg" width="900" height="1600"
+            alt="Caja de la edición impresa de julio de 2024" loading="lazy" decoding="async">
+          <img src="assets/ui-card-deck/mazo-impreso.jpg" width="900" height="1600"
+            alt="Mazo de cartas de la edición impresa" loading="lazy" decoding="async">
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="taller" data-section-theme="paper" aria-labelledby="taller-titulo">
+      <header class="chapter-head">
+        <h2 class="section-title" id="taller-titulo">Campus Party Uruguay</h2>
+        <div class="case-text">
+          <p>El 9 de agosto de 2024 presenté el taller <strong>Diseñando experiencia de usuario con cartas de
+              interfaz</strong> en Campus Party Uruguay.</p>
+          <p>La actividad proponía trabajar en grupos sobre situaciones ficticias, como diseñar una aplicación para un
+            barrio, una feria ecológica o una plataforma educativa. Preparé los ejercicios para que los participantes
+            pudieran definir funcionalidades y construir recorridos de usuario utilizando las cartas y hojas de papel.
+          </p>
+          <p>Durante el taller los grupos discutieron sus propuestas, distribuyeron componentes sobre la mesa y
+            dibujaron conexiones entre ellos. Cada grupo podía revisar y modificar el recorrido sobre el papel.</p>
+        </div>
+      </header>
+      <div class="deck-grid deck-workshop">
+        <img src="assets/ui-card-deck/20240809_140824.png" width="1200" height="1600"
+          alt="Plano general de los grupos trabajando en Campus Party" loading="lazy" decoding="async">
+        <img src="assets/ui-card-deck/20240809_140434.png" width="1200" height="1600"
+          alt="Facilitación y acompañamiento del trabajo en grupo" loading="lazy" decoding="async">
+        <img src="assets/ui-card-deck/20240809_141922.png" width="1200" height="1600"
+          alt="Participantes discutiendo componentes y construyendo una propuesta" loading="lazy" decoding="async">
+        <img src="assets/ui-card-deck/20240809_142030.png" width="1200" height="1600"
+          alt="Primer plano de las manos y cartas en uso" loading="lazy" decoding="async">
+      </div>
+    </section>
+
+    <section class="section" id="materiales" data-section-theme="blue" aria-labelledby="materiales-titulo">
+      <header class="chapter-head">
+        <h2 class="section-title" id="materiales-titulo">Materiales del proyecto</h2>
+        <div class="case-text">
+          <p><a href="https://github.com/1950Labs/UI_Card_Deck">UI Card Deck en GitHub</a></p>
+          <p><a
+              href="https://uruguay.campus-party.org/networking-area/disenando-experiencia-de-usuario-con-cartas-de-interfaz/">Ficha
+              del taller en Campus Party Uruguay</a></p>
+        </div>
+      </header>
+
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <h2>Más proyectos</h2>
+        <a class="footer-link" href="index.html#proyectos">Ver el portfolio</a>
+      </div>
+      <div class="footer-end meta">
+        <span>Leandro Fernández</span>
+        <a href="https://www.linkedin.com/in/leandrofernandezuiux">LinkedIn</a>
+        <a href="#inicio">Volver al inicio</a>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>

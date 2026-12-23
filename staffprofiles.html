@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="es-UY">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Caso de Staff Profiles por Leandro Fernández. De una herramienta para generar currículums a una plataforma de recruiting en 1950Labs.">
+  <meta name="theme-color" content="#f7f5ee">
+  <title>Staff Profiles — Leandro Fernández</title>
+  <link rel="preload" href="assets/fonts/maison-neue-book.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/maison-neue-bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="project-page.css">
+  <script src="section-theme.js" defer></script>
+</head>
+<body id="inicio">
+  <a class="skip" href="#contenido">Ir al contenido</a>
+  <header class="site-header wrap">
+    <a class="brand" href="index.html" aria-label="Leandro Fernández, inicio del portfolio">
+      <span class="mark" aria-hidden="true">LF</span>
+      <span class="brand-label">Leandro Fernández</span>
+    </a>
+    <nav aria-label="Navegación principal">
+      <a href="index.html#staffprofiles">Volver al portfolio</a>
+      <a class="social" href="https://www.linkedin.com/in/leandrofernandezuiux">LinkedIn</a>
+    </nav>
+  </header>
+
+  <main class="wrap project-page" id="contenido" tabindex="-1">
+    <section class="case-cover" data-section-theme="paper" aria-labelledby="case-title">
+      <div class="case-cover-grid">
+        <div>
+          <p class="chapter-kicker meta">Diseño de producto en 1950Labs</p>
+          <h1 class="case-title-long" id="case-title">Staff Profiles</h1>
+          <p class="case-subtitle">Diseño y evolución de un sistema de selección de talento</p>
+          <p class="case-lede">Cuando empecé a trabajar en Staff Profiles, su principal función era organizar perfiles profesionales y exportar currículums en PDF. A medida que el producto fue creciendo, trabajé junto a Recruiting y Desarrollo en el diseño de las funcionalidades que hoy permiten gestionar posiciones abiertas, evaluar candidatos y seguir los procesos de selección.</p>
+        </div>
+        <figure class="case-figure">
+          <img src="assets/staffprofiles/portada-candidatos-tablet.webp" width="1672" height="941" alt="Una tablet muestra el listado de candidatos y los filtros de búsqueda de Staff Profiles" fetchpriority="high" decoding="async">
+          <figcaption>Montaje del listado de candidatos de Staff Profiles en una tablet.</figcaption>
+        </figure>
+      </div>
+      <nav class="chapter-index case-index" aria-label="Secciones del caso">
+        <a href="#origen">Origen e identidad</a>
+        <a href="#recruiting">Recruiting</a>
+        <a href="#posiciones">Posiciones</a>
+        <a href="#reportes">Reportes</a>
+        <a href="#experimentacion">Experimentación con IA</a>
+        <a href="#impacto">Impacto en el negocio</a>
+        <a href="#resultado">Resultado</a>
+      </nav>
+    </section>
+
+    <section class="section" id="origen" aria-labelledby="origen-titulo">
+      <header class="chapter-head">
+        <h2 class="section-title" id="origen-titulo">Origen e identidad · 2023</h2>
+        <div class="case-text">
+          <p>El producto se conocía inicialmente como Web Profiles y había sido desarrollado para uso interno de 1950Labs. Permitía centralizar la información profesional de los candidatos y generar currículums con un formato común para presentarlos a clientes.</p>
+          <p>Con el cambio de nombre a Staff Profiles, trabajé en el diseño de su identidad visual y en su aplicación a las interfaces. El logotipo parte de la superposición de perfiles humanos, mientras que el azul y el verde se incorporaron al lenguaje visual del producto.</p>
+        </div>
+      </header>
+      <div class="case-gallery case-gallery-pair">
+        <figure class="case-figure">
+          <img src="assets/staffprofiles/logotipo-boceto-y-version-color.webp" width="2050" height="1278" alt="Logotipo de Staff Profiles en negro sobre papel texturizado y en su versión azul y verde" loading="lazy" decoding="async">
+          <figcaption>Logotipo de Staff Profiles en versión texturizada y a color.</figcaption>
+        </figure>
+        <figure class="case-figure">
+          <img src="assets/staffprofiles/identidad-login.webp" width="2048" height="1280" alt="Pantalla de acceso con la identidad azul y verde de Staff Profiles" loading="lazy" decoding="async">
+          <figcaption>Aplicación de la identidad visual en la pantalla de acceso.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="recruiting" data-section-theme="paper" aria-labelledby="recruiting-titulo">
+      <header class="chapter-head">
+        <p class="chapter-kicker meta">Flujos de recruiting</p>
+        <h2 class="section-title" id="recruiting-titulo">Registro y evaluación de candidatos</h2>
+        <div class="case-text">
+          <p>Junto al equipo de People y Desarrollo, revisé las distintas etapas del proceso de selección y la información que necesitaba cada persona que intervenía en él.</p>
+          <p>Una de las funcionalidades que diseñé fue la bandeja de precandidatos. Esta permite guardar un perfil como borrador, revisar sus datos y completar la información antes de incorporarlo a la base de candidatos. La importación de perfiles desde LinkedIn complementó ese trabajo.</p>
+          <p>También diseñé fichas de candidatos, bandejas de entrevistas y formularios de evaluación. En estas funcionalidades fue importante distinguir la solicitud de una entrevista de su posterior evaluación, así como definir los estados que permiten identificar qué entrevistas están pendientes y cuáles ya cuentan con feedback. Documenté las reglas del proceso para su implementación.</p>
+        </div>
+      </header>
+      <section class="case-flow" aria-labelledby="flujo-interaccion-titulo">
+        <h3 id="flujo-interaccion-titulo">Diseño del flujo de interacción</h3>
+        <figure class="case-flow-figure">
+          <ol class="case-flow-map" role="list" aria-label="Recorrido por las interfaces de Staff Profiles">
+            <li class="case-flow-stage">
+              <h4>Incorporación</h4>
+              <div class="case-flow-inputs case-flow-branches">
+                <p class="case-flow-node"><strong>LinkedIn</strong><span>Importar y aprobar el borrador</span></p>
+                <p class="case-flow-node"><strong>Invitación</strong><span>Completar datos o cargar un CV</span></p>
+              </div>
+              <p class="case-flow-node case-flow-main"><strong>Perfil profesional</strong><span>Registro en la base de talento</span></p>
+            </li>
+            <li class="case-flow-stage">
+              <h4>Matching</h4>
+              <div class="case-flow-inputs">
+                <p class="case-flow-node"><strong>Posición abierta</strong><span>Cliente, rol y requisitos</span></p>
+              </div>
+              <p class="case-flow-node case-flow-main case-flow-accent"><strong>Detalle de la posición</strong><span>Comparar requisitos y ver candidatos sugeridos</span></p>
+            </li>
+            <li class="case-flow-stage">
+              <h4>Evaluación</h4>
+              <p class="case-flow-node case-flow-main"><strong>Candidato asignado</strong><span>Seguimiento de etapas, entrevistas y comentarios</span></p>
+            </li>
+            <li class="case-flow-stage">
+              <h4>Cierre</h4>
+              <p class="case-flow-node case-flow-main"><strong>Resultado de la evaluación</strong></p>
+              <div class="case-flow-outcomes case-flow-branches">
+                <p class="case-flow-node case-flow-hired"><strong>Contratado</strong><span>Verificar si se cubrieron las vacantes</span></p>
+                <p class="case-flow-node case-flow-rejected"><strong>No avanza</strong><span>Registrar el rechazo</span></p>
+              </div>
+            </li>
+          </ol>
+        </figure>
+        <div class="case-text case-flow-copy">
+          <p>El crecimiento del producto implicó definir cómo se relacionaban las distintas interfaces y cómo circulaba la información entre ellas.</p>
+          <p>Trabajé en el diseño de un flujo que contempla diferentes formas de incorporar candidatos, ya sea mediante la importación de perfiles desde LinkedIn o a través del registro del propio profesional. Una vez incorporados a la base de talento, los candidatos pueden asociarse a posiciones abiertas, evaluar su compatibilidad con los requisitos de una búsqueda y registrar las distintas etapas de cada proceso de selección.</p>
+        </div>
+      </section>
+      <h3 class="case-subheading" id="tarjeta-precandidato">Tarjeta de precandidato</h3>
+      <figure class="case-figure">
+        <img src="assets/staffprofiles/tarjeta-precandidato.svg" width="1280" height="720" alt="Tarjeta de precandidato anotada con foto, nombre, rol, país, medalla de IA, reclutador asignado, etiquetas y fecha de inclusión" loading="lazy" decoding="async">
+        <figcaption>Información visible de un vistazo en la tarjeta de precandidato.</figcaption>
+      </figure>
+      <section class="case-candidate-detail" aria-labelledby="informacion-laboral-candidato">
+        <h3 class="case-subheading" id="informacion-laboral-candidato">Información laboral del candidato</h3>
+        <figure class="case-figure">
+          <img src="assets/staffprofiles/informacion-laboral-candidato.svg" width="1574" height="999" alt="Ficha anotada de una candidata con un proyecto destacado, datos de experiencia, navegación por secciones y accesos a notas, evaluaciones y entrevistas" loading="lazy" decoding="async">
+        </figure>
+        <div class="case-text case-flow-copy">
+          <p>Diseñé la ficha del candidato organizando su información profesional, competencias técnicas, proyectos y trayectoria laboral. Uno de los desafíos fue integrar el historial de entrevistas y procesos de selección en una misma interfaz, facilitando la consulta y actualización de perfiles por parte del equipo de Recruiting.</p>
+        </div>
+      </section>
+      <div class="case-gallery case-gallery-mobile">
+        <figure class="case-figure">
+          <img src="assets/staffprofiles/perfil-profesional.webp" width="2048" height="1280" alt="Ficha de un candidato con competencias técnicas y secciones de su trayectoria" loading="lazy" decoding="async">
+          <figcaption>Perfil profesional y competencias técnicas del candidato.</figcaption>
+        </figure>
+        <figure class="case-figure">
+          <img src="assets/staffprofiles/historial-screening.webp" width="2048" height="1280" alt="Historial de entrevistas iniciales dentro de la ficha de un candidato" loading="lazy" decoding="async">
+          <figcaption>Historial de screening dentro de la ficha del candidato.</figcaption>
+        </figure>
+        <figure class="case-figure">
+          <img src="assets/staffprofiles/etapas-seleccion.webp" width="2048" height="1280" alt="Tarjeta con el registro de etapas de un proceso de selección" loading="lazy" decoding="async">
+          <figcaption>Registro de las etapas de selección.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="posiciones" data-section-theme="ink" aria-labelledby="posiciones-titulo">
+      <header class="chapter-head">
+        <p class="chapter-kicker meta">Arquitectura de información · 2024</p>
+        <h2 class="section-title" id="posiciones-titulo">El módulo de posiciones abiertas</h2>
+        <div class="case-text">
+          <p>Una de las decisiones más importantes en la evolución del producto fue diseñar un módulo específico para gestionar las búsquedas de personal. Hasta entonces, el perfil profesional era el centro de la herramienta. Con las posiciones abiertas, aparecía una nueva relación: un mismo candidato podía participar en varios procesos de selección, incluso para distintos clientes.</p>
+          <p>Trabajé en el diseño de esa relación y en cómo debía representarse en la interfaz. Cada posición necesitaba sus propios requisitos, responsables y candidatos asociados. A su vez, cada proceso debía conservar su historial y estado sin duplicar la ficha del candidato.</p>
+        </div>
+      </header>
+      <div class="case-gallery case-gallery-pair">
+        <figure class="case-figure">
+          <img src="assets/staffprofiles/posiciones-abiertas.webp" width="2048" height="1280" alt="Listado de posiciones abiertas con sus estados de búsqueda" loading="lazy" decoding="async">
+          <figcaption>Listado de posiciones abiertas y sus estados.</figcaption>
+        </figure>
+        <figure class="case-figure">
+          <img src="assets/staffprofiles/detalle-posicion.webp" width="2048" height="1280" alt="Vista de una posición con información de la búsqueda y candidatos asociados" loading="lazy" decoding="async">
+          <figcaption>Detalle de una búsqueda, sus requisitos y candidatos asociados.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="reportes" data-section-theme="blue" aria-labelledby="reportes-titulo">
+      <header class="chapter-head">
+        <h2 class="section-title" id="reportes-titulo">Diseño de reportes · 2026</h2>
+        <div class="case-text">
+          <p>El diseño de los reportes planteó algunas preguntas que era necesario resolver antes de trabajar en las pantallas. ¿Se debía contabilizar una posición o la cantidad de vacantes que tenía? ¿Qué fecha correspondía utilizar para registrar un evento del proceso de selección?</p>
+          <p>Trabajé en propuestas para definir esos criterios y trasladarlos al diseño de las vistas de reportes. El objetivo era que el equipo pudiera consultar los candidatos presentados a clientes y revisar el avance de las búsquedas utilizando criterios de medición consistentes.</p>
+        </div>
+      </header>
+      <figure class="case-figure case-figure-wide">
+        <img src="assets/staffprofiles/reportes-envios.webp" width="2048" height="1280" alt="Vista de reportes de candidatos enviados a clientes" loading="lazy" decoding="async">
+        <figcaption>Vista operativa del reporte de candidatos presentados a clientes.</figcaption>
+      </figure>
+    </section>
+
+    <section class="section" id="experimentacion" data-section-theme="ink" aria-labelledby="experimentacion-titulo">
+      <header class="chapter-head">
+        <h2 class="section-title" id="experimentacion-titulo">Experimentación con inteligencia artificial · 2025–2026</h2>
+        <div class="case-text">
+          <p>Parte de mi trabajo consistió en explorar funcionalidades antes de incorporarlas al producto. Probé consultas en lenguaje natural y comparé los resultados del asistente con los de las búsquedas realizadas desde la interfaz. También trabajé en dos propuestas vinculadas al proceso de selección.</p>
+        </div>
+      </header>
+      <div class="editorial-grid case-proposals">
+        <article>
+          <h3>Formularios de pre-screening</h3>
+          <p>Propuse utilizar formularios externos asociados a posiciones abiertas como una primera versión del flujo de pre-screening. Esto permitía probar la dinámica con el equipo de Recruiting antes de destinar tiempo de desarrollo a una nueva funcionalidad.</p>
+        </article>
+        <article>
+          <h3>Calibración de posiciones</h3>
+          <p>Diseñé un componente para consultar los antecedentes de búsquedas similares, especialmente los motivos por los que un cliente había aceptado o rechazado candidatos anteriormente. Preparé una primera versión funcional en ChatGPT para probar qué información podía recuperarse del histórico y cómo podía utilizarla el equipo al iniciar una búsqueda.</p>
+          <p>Durante las pruebas apareció una limitación relevante: muchos candidatos habían avanzado en los procesos sin que quedara registrado el motivo de la decisión. Ese feedback es necesario para que el histórico pueda utilizarse como referencia en futuras búsquedas.</p>
+        </article>
+      </div>
+      <div class="case-detail-gallery case-workshop-gallery">
+        <figure class="case-figure">
+          <img src="assets/staffprofiles/requisitos-generados-ia.webp" width="307" height="450" alt="Detalle de requisitos de una posición agrupados por prioridad" loading="lazy" decoding="async">
+          <figcaption>Requisitos de una posición generados por IA y organizados por prioridad.</figcaption>
+        </figure>
+        <figure class="case-figure">
+          <img src="assets/staffprofiles/matching-candidatos.webp" width="385" height="339" alt="Detalle de la interfaz con candidatos sugeridos y puntuaciones de coincidencia" loading="lazy" decoding="async">
+          <figcaption>Sugerencias de candidatos y puntuaciones de coincidencia con una posición.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="impacto" data-section-theme="paper" aria-labelledby="impacto-titulo">
+      <header class="chapter-head">
+        <h2 class="section-title" id="impacto-titulo">Impacto en el negocio</h2>
+        <div class="case-text">
+          <p>Para una empresa de staff augmentation como 1950Labs, contar con una base propia de candidatos tiene un valor comercial concreto. Cuando un cliente solicita un perfil, el equipo puede consultar profesionales que ya tiene registrados, revisar su experiencia y evaluar si cumplen con los requisitos de la búsqueda.</p>
+          <p>A diciembre de 2026, Staff Profiles cuenta con:</p>
+        </div>
+      </header>
+      <dl class="editorial-grid case-stats" aria-describedby="impacto-fuente">
+        <div><dt>1.532</dt><dd>Candidatos registrados</dd></div>
+        <div><dt>1.462</dt><dd>Perfiles completos</dd></div>
+        <div><dt>95,4&nbsp;%</dt><dd>De los candidatos registrados cuentan con un perfil completo</dd></div>
+      </dl>
+      <p class="case-stat-source" id="impacto-fuente">Datos de las capturas del producto de diciembre de 2026. El porcentaje se calculó sobre el total de candidatos registrados.</p>
+      <div class="editorial-grid">
+        <article>
+          <h3>Tiempo de búsqueda</h3>
+          <p>El equipo puede comenzar una nueva búsqueda consultando su base de talento, sin tener que generar todos los perfiles profesionales desde cero.</p>
+        </article>
+        <article>
+          <h3>Calidad de las presentaciones</h3>
+          <p>La información estructurada sobre experiencia y competencias facilita la comparación de candidatos con los requisitos de una posición y aporta contexto para decidir qué perfiles presentar a un cliente.</p>
+        </article>
+        <article>
+          <h3>Aprovechamiento de la base de talento</h3>
+          <p>Un candidato que ya participó en un proceso de selección puede ser considerado para otra oportunidad. Su ficha se mantiene disponible junto con el historial de los procesos en los que participó.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="resultado" data-section-theme="blue" aria-labelledby="resultado-titulo">
+      <header class="chapter-head">
+        <h2 class="section-title" id="resultado-titulo">Resultado</h2>
+        <div class="case-text">
+          <p>Staff Profiles es hoy una herramienta que reúne la gestión de perfiles profesionales, las posiciones abiertas y el seguimiento de los procesos de selección. Su evolución fue el resultado del trabajo conjunto de Recruiting, Desarrollo y Dirección de 1950Labs.</p>
+          <p>Mi participación también fue cambiando a lo largo del proyecto. Empecé trabajando en la identidad visual y el diseño de interfaces. Con la incorporación de nuevas funcionalidades, pasé a involucrarme en la arquitectura de información, la definición de reglas de negocio y el diseño de los procesos que utilizan los equipos de selección. Más recientemente, trabajé en la validación de propuestas que aprovechan la información histórica del producto y la inteligencia artificial.</p>
+          <p class="case-note">Proyecto de diseño de producto realizado en 1950Labs. Las imágenes corresponden a distintas etapas de evolución de Staff Profiles e incluyen montajes realizados a partir de capturas del producto.</p>
+        </div>
+      </header>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <h2>Más proyectos</h2>
+        <a class="footer-link" href="index.html#proyectos">Ver el portfolio</a>
+      </div>
+      <div class="footer-end meta">
+        <span>Leandro Fernández</span>
+        <a href="https://www.linkedin.com/in/leandrofernandezuiux">LinkedIn</a>
+        <a href="#inicio">Volver al inicio</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

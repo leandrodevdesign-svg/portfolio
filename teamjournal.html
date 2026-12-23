@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="es-UY">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Caso de TeamJournal por Leandro Fernández. Diseño de producto y usabilidad para el seguimiento asincrónico de equipos distribuidos en 1950Labs.">
+  <meta name="theme-color" content="#f7f5ee">
+  <title>TeamJournal — Leandro Fernández</title>
+  <link rel="preload" href="assets/fonts/maison-neue-book.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/maison-neue-bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="project-page.css">
+  <script src="section-theme.js" defer></script>
+</head>
+<body id="inicio">
+  <a class="skip" href="#contenido">Ir al contenido</a>
+  <header class="site-header wrap">
+    <a class="brand" href="index.html" aria-label="Leandro Fernández, inicio del portfolio">
+      <span class="mark" aria-hidden="true">LF</span>
+      <span class="brand-label">Leandro Fernández</span>
+    </a>
+    <nav aria-label="Navegación principal">
+      <a href="index.html#teamjournal">Volver al portfolio</a>
+      <a class="social" href="https://www.linkedin.com/in/leandrofernandezuiux">LinkedIn</a>
+    </nav>
+  </header>
+
+  <main class="wrap project-page" id="contenido" tabindex="-1">
+    <section class="case-cover" data-section-theme="paper" aria-labelledby="case-title">
+      <div class="case-cover-grid">
+        <div>
+          <p class="chapter-kicker meta">1950Labs · Diseño de producto y UX/UI · Herramienta interna de colaboración</p>
+          <h1 class="case-title-long" id="case-title">TeamJournal</h1>
+          <p class="case-subtitle">Una herramienta para registrar y compartir el trabajo de los equipos</p>
+          <p class="case-lede">TeamJournal reúne las actualizaciones de trabajo de un equipo en un espacio común. Cada persona puede responder preguntas sobre sus avances, compartir recursos y consultar lo que están haciendo sus compañeros, sin depender exclusivamente de una reunión.</p>
+        </div>
+        <figure class="case-figure">
+          <a href="assets/teamjournal/01-portada-producto.webp">
+            <img src="assets/teamjournal/01-portada-producto.webp" width="1672" height="941" fetchpriority="high" alt="Vista editorial de TeamJournal y sus componentes" decoding="async">
+          </a>
+          <figcaption>El feed y los componentes de TeamJournal.</figcaption>
+        </figure>
+      </div>
+      <nav class="chapter-index case-index" aria-label="Secciones del caso">
+        <a href="#desafio">Origen</a>
+        <a href="#experiencia">Feed</a>
+        <a href="#check-in">Check-in</a>
+        <a href="#tableros">Tableros</a>
+        <a href="#permisos">Permisos</a>
+        <a href="#configuracion">Rutinas</a>
+        <a href="#resultado">Resultado</a>
+      </nav>
+    </section>
+
+    <section class="section" id="desafio" data-section-theme="ink" aria-labelledby="desafio-titulo">
+      <header class="chapter-head">
+        <h2 class="section-title" id="desafio-titulo">Origen del producto</h2>
+        <div class="case-text">
+          <p>El proyecto tiene antecedentes en SimpleCheckIns, en 2020. La idea de registrar respuestas periódicas evolucionó hacia TeamJournal, una herramienta que organiza el intercambio de información dentro de los equipos mediante tableros, preguntas y publicaciones.</p>
+          <p id="participacion">Diseñé el recorrido desde el acceso a TeamJournal hasta la primera publicación. El objetivo era que cada persona pudiera encontrar su tablero, responder una pregunta y consultar las novedades del equipo.</p>
+        </div>
+      </header>
+      <figure class="case-figure">
+        <a href="assets/teamjournal/02-acceso.webp">
+          <img src="assets/teamjournal/02-acceso.webp" width="1448" height="1086" loading="lazy" alt="Inicio de sesión de TeamJournal en una escena de oficina" decoding="async">
+        </a>
+        <figcaption>Acceso a TeamJournal. Montaje editorial.</figcaption>
+      </figure>
+    </section>
+
+    <section class="section" id="experiencia" data-section-theme="paper" aria-labelledby="experiencia-titulo">
+      <header class="chapter-head">
+        <h2 class="section-title" id="experiencia-titulo">La actividad del equipo en una sola vista</h2>
+        <div class="case-text">
+          <p>Diseñé el feed en tres zonas. A la izquierda se navega por los tableros. En el centro se leen las publicaciones y se escriben los check-ins. A la derecha se consultan las notificaciones.</p>
+        </div>
+      </header>
+      <div class="case-gallery case-gallery-pair">
+        <figure class="case-figure">
+          <a href="assets/teamjournal/03-feed-en-uso.webp">
+            <img src="assets/teamjournal/03-feed-en-uso.webp" width="1448" height="1086" loading="lazy" alt="TeamJournal durante una jornada de trabajo" decoding="async">
+          </a>
+          <figcaption>El feed durante una jornada de trabajo.</figcaption>
+        </figure>
+        <figure class="case-figure">
+          <a href="assets/teamjournal/16-feed-demo.webp">
+            <img src="assets/teamjournal/16-feed-demo.webp" width="2048" height="1406" loading="lazy" alt="Vista del feed con datos de demostración" decoding="async">
+          </a>
+          <figcaption>Vista de demostración con navegación, publicaciones y avisos.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="check-in" data-section-theme="blue" aria-labelledby="check-in-titulo">
+      <header class="chapter-head">
+        <h2 class="section-title" id="check-in-titulo">El check-in como unidad de trabajo</h2>
+        <div class="case-text">
+          <p>El check-in permite responder una pregunta concreta, asociar la respuesta a un proyecto o checkpoint e incorporar archivos cuando hace falta. Una actualización puede ser tan breve como indicar qué se hizo durante el día o tan estructurada como documentar actividades y horarios.</p>
+        </div>
+      </header>
+      <div class="case-gallery case-gallery-pair">
+        <figure class="case-figure">
+          <a href="assets/teamjournal/04-check-in.webp">
+            <img src="assets/teamjournal/04-check-in.webp" width="1448" height="1086" loading="lazy" alt="Composición editorial del registro de un check-in" decoding="async">
+          </a>
+          <figcaption>Registro de una actualización desde el feed.</figcaption>
+        </figure>
+        <figure class="case-figure">
+          <a href="assets/teamjournal/11-checkpoint-demo.webp">
+            <img src="assets/teamjournal/11-checkpoint-demo.webp" width="2048" height="1406" loading="lazy" alt="Checkpoint con preguntas y una respuesta de demostración" decoding="async">
+          </a>
+          <figcaption>El checkpoint reúne las preguntas y una respuesta anterior.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="tableros" data-section-theme="paper" aria-labelledby="tableros-titulo">
+      <header class="chapter-head">
+        <h2 class="section-title" id="tableros-titulo">Tableros, checkpoints y conversación</h2>
+        <div class="case-text">
+          <p>Los tableros agrupan espacios de trabajo. Dentro de ellos, los checkpoints definen las preguntas o rutinas que necesita cada equipo. Las publicaciones admiten comentarios y reacciones, de modo que una actualización puede dar lugar a una conversación sin perder el contexto original. Las vistas previas de enlaces permiten compartir recursos junto a esas actualizaciones.</p>
+        </div>
+      </header>
+      <figure class="case-figure">
+        <a href="assets/teamjournal/05-tableros.webp">
+          <img src="assets/teamjournal/05-tableros.webp" width="1448" height="1086" loading="lazy" alt="Vista editorial de las categorías y el tablero" decoding="async">
+        </a>
+        <figcaption>Tableros para organizar los espacios de trabajo.</figcaption>
+      </figure>
+      <div class="case-gallery case-gallery-pair">
+        <figure class="case-figure">
+          <a href="assets/teamjournal/06-comentarios.webp">
+            <img src="assets/teamjournal/06-comentarios.webp" width="1448" height="1086" loading="lazy" alt="Detalle de comentarios en una publicación" decoding="async">
+          </a>
+          <figcaption>Comentarios y reacciones en una publicación.</figcaption>
+        </figure>
+        <figure class="case-figure">
+          <a href="assets/teamjournal/07-enlaces.webp">
+            <img src="assets/teamjournal/07-enlaces.webp" width="1448" height="1086" loading="lazy" alt="Detalle de un recurso compartido" decoding="async">
+          </a>
+          <figcaption>Vista previa de un recurso compartido.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="permisos" data-section-theme="ink" aria-labelledby="permisos-titulo">
+      <header class="chapter-head">
+        <h2 class="section-title" id="permisos-titulo">Permisos y administración</h2>
+        <div class="case-text">
+          <p>Quien administra un tablero puede gestionar sus miembros y decidir quién puede leer los check-ins de cada checkpoint. También puede configurar las notificaciones y los recordatorios de cada rutina.</p>
+          <p>Trabajé en la integración con Trello, en cómo compartir los check-ins y en la forma de explicar las opciones de notificación.</p>
+        </div>
+      </header>
+      <div class="case-gallery case-gallery-pair">
+        <figure class="case-figure">
+          <a href="assets/teamjournal/08-permisos.webp">
+            <img src="assets/teamjournal/08-permisos.webp" width="1448" height="1086" loading="lazy" alt="Montaje editorial de la administración de permisos" decoding="async">
+          </a>
+          <figcaption>Control de lectura por persona.</figcaption>
+        </figure>
+        <figure class="case-figure">
+          <a href="assets/teamjournal/14-editar-tablero.webp">
+            <img src="assets/teamjournal/14-editar-tablero.webp" width="2048" height="1406" loading="lazy" alt="Edición de miembros y roles con datos de demostración" decoding="async">
+          </a>
+          <figcaption>Edición de miembros y roles del tablero.</figcaption>
+        </figure>
+      </div>
+      <div class="case-gallery case-gallery-pair">
+        <figure class="case-figure">
+          <a href="assets/teamjournal/13-notificaciones.webp">
+            <img src="assets/teamjournal/13-notificaciones.webp" width="1360" height="1520" loading="lazy" alt="Configuración de notificaciones de un checkpoint" decoding="async">
+          </a>
+          <figcaption>Avisos de nuevos check-ins, comentarios y recordatorios.</figcaption>
+        </figure>
+        <figure class="case-figure">
+          <a href="assets/teamjournal/15-integracion-trello.webp">
+            <img src="assets/teamjournal/15-integracion-trello.webp" width="1360" height="1180" loading="lazy" alt="Panel de integración con Trello y botón de inicio de sesión" decoding="async">
+          </a>
+          <figcaption>Acceso a la integración con Trello.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="configuracion" data-section-theme="paper" aria-labelledby="configuracion-titulo">
+      <header class="chapter-head">
+        <h2 class="section-title" id="configuracion-titulo">Rutinas adaptadas a cada equipo</h2>
+        <div class="case-text">
+          <p>Al crear un checkpoint se puede definir su frecuencia, añadir preguntas y configurar las condiciones de acceso y participación. Así, el mismo modelo sirve para una actualización diaria o para registrar una entrevista técnica.</p>
+          <p>En el formulario de QA, las preguntas abarcan experiencia, automatización, tecnologías, integración continua y evaluación técnica. Revisé este recorrido para explorar una posible integración con <a href="staffprofiles.html">Staff Profiles</a>.</p>
+        </div>
+      </header>
+      <div class="case-gallery case-gallery-pair case-checkpoint-gallery">
+        <figure class="case-figure">
+          <a href="assets/teamjournal/09-configurar-checkpoint.webp">
+            <img src="assets/teamjournal/09-configurar-checkpoint.webp" width="1448" height="1086" loading="lazy" alt="Escena editorial de planificación de un nuevo checkpoint" decoding="async">
+          </a>
+          <figcaption>Planificación de un nuevo checkpoint.</figcaption>
+        </figure>
+        <figure class="case-figure">
+          <a href="assets/teamjournal/12-entrevista-qa.webp">
+            <img src="assets/teamjournal/12-entrevista-qa.webp" width="1313" height="2048" loading="lazy" alt="Formulario de entrevista técnica QA con datos de demostración" decoding="async">
+          </a>
+          <figcaption>Formulario de entrevista técnica de QA con datos de demostración.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="resultado" data-section-theme="blue" aria-labelledby="resultado-titulo">
+      <header class="chapter-head">
+        <h2 class="section-title" id="resultado-titulo">Un producto que sigue formando parte del trabajo interno</h2>
+        <div class="case-text">
+          <p>TeamJournal se utiliza como herramienta interna de 1950Labs y su interfaz reúne funciones de colaboración, administración y soporte.</p>
+          <p>El mismo modelo de tableros, checkpoints, respuestas y conversaciones permite registrar tanto una actualización breve como una evaluación técnica detallada.</p>
+        </div>
+      </header>
+      <figure class="case-figure">
+        <a href="assets/teamjournal/10-equipo.webp">
+          <img src="assets/teamjournal/10-equipo.webp" width="1448" height="1086" loading="lazy" alt="Escena conceptual de una reunión de equipo con check-ins" decoding="async">
+        </a>
+        <figcaption>Escena conceptual de una reunión de equipo con check-ins.</figcaption>
+      </figure>
+      <p class="case-note">Las imágenes combinan montajes editoriales ilustrativos y vistas del producto con datos de demostración.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <h2>Más proyectos</h2>
+        <a class="footer-link" href="index.html#proyectos">Ver el portfolio</a>
+      </div>
+      <div class="footer-end meta">
+        <span>Leandro Fernández</span>
+        <a href="https://www.linkedin.com/in/leandrofernandezuiux">LinkedIn</a>
+        <a href="#inicio">Volver al inicio</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

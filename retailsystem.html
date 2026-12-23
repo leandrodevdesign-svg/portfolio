@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="es-UY">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Caso de RetailSystem por Leandro Fernández. Un sistema de plantillas reutilizables para Shopify y una propuesta de sitio web para Iroka Interiors.">
+  <meta name="theme-color" content="#f7f5ee">
+  <title>RetailSystem — Leandro Fernández</title>
+  <link rel="preload" href="assets/fonts/maison-neue-book.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/maison-neue-bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="project-page.css">
+  <script src="section-theme.js" defer></script>
+</head>
+<body id="inicio">
+  <a class="skip" href="#contenido">Ir al contenido</a>
+  <header class="site-header wrap">
+    <a class="brand" href="index.html" aria-label="Leandro Fernández, inicio del portfolio">
+      <span class="mark" aria-hidden="true">LF</span>
+      <span class="brand-label">Leandro Fernández</span>
+    </a>
+    <nav aria-label="Navegación principal">
+      <a href="index.html#retailsystem">Volver al portfolio</a>
+      <a class="social" href="https://www.linkedin.com/in/leandrofernandezuiux">LinkedIn</a>
+    </nav>
+  </header>
+
+  <main class="wrap project-page" id="contenido" tabindex="-1">
+    <section class="case-cover" data-section-theme="paper" aria-labelledby="case-title">
+      <div class="case-cover-grid">
+        <div>
+          <p class="chapter-kicker meta">Diseño de e-commerce en 1950Labs</p>
+          <h1 class="case-title-long" id="case-title">RetailSystem</h1>
+          <p class="case-subtitle">Un sistema de plantillas para Shopify</p>
+          <p class="case-lede">Propuse y dirigí el diseño de un sistema de plantillas que ayudó a RetailSystem a preparar nuevas tiendas con menos trabajo de diseño y adaptarlas a la identidad de cada comercio.</p>
+        </div>
+        <figure class="case-figure">
+          <img src="assets/retailsystem/portada.webp" width="1600" height="1157" alt="Tres portadas superpuestas con muebles y accesorios para el hogar" fetchpriority="high" decoding="async">
+          <figcaption>Montaje de las tiendas de Keens, Iroka Interiors y Sofaworx.</figcaption>
+        </figure>
+      </div>
+      <nav class="chapter-index case-index" aria-label="Secciones del caso">
+        <a href="#plantilla">Sistema de plantillas</a>
+        <a href="#iroka">Iroka Interiors</a>
+      </nav>
+    </section>
+
+    <section class="section" id="plantilla" data-section-theme="ink" aria-labelledby="plantilla-titulo">
+      <header class="chapter-head">
+        <h2 class="section-title" id="plantilla-titulo">Un sistema de diseño para múltiples tiendas</h2>
+        <div class="case-text">
+          <p>RetailSystem es una empresa que desarrolla software de gestión y punto de venta para comercios, principalmente del sector del mobiliario y el descanso. Como parte de su estrategia comercial, ofrecía a sus clientes el diseño de tiendas online personalizadas, facilitando así la venta de su software de gestión.</p>
+        </div>
+      </header>
+
+      <section class="case-template-step" id="desafio" aria-labelledby="desafio-titulo">
+        <header class="chapter-head">
+          <h3 class="case-template-step-title" id="desafio-titulo">El desafío</h3>
+          <div class="case-text">
+            <p>Diseñar una tienda online para cada nuevo cliente implicaba una inversión considerable de tiempo y recursos para RetailSystem. Aunque cada comercio tenía su propia identidad, en cada proyecto se repetía el trabajo de diseñar la navegación, las categorías, los catálogos y las fichas de producto, y de adaptar las pantallas a dispositivos móviles.</p>
+            <p>Identifiqué una oportunidad para reducir ese esfuerzo sin comprometer la capacidad de ofrecer una experiencia personalizada a cada comercio.</p>
+          </div>
+        </header>
+        <figure class="case-retail-flow case-retail-flow-original" aria-labelledby="retail-flujo-original" aria-describedby="retail-flujo-original-duracion retail-flujo-original-nota">
+          <h4 class="case-subheading" id="retail-flujo-original">El proceso original</h4>
+          <p class="case-retail-flow-duration" id="retail-flujo-original-duracion"><strong>De 15 días a un mes</strong> por cliente.</p>
+          <ol class="case-retail-flow-map" role="list">
+            <li class="case-retail-flow-step case-flow-node">Nuevo cliente</li>
+            <li class="case-retail-flow-step case-flow-node">Relevamiento</li>
+            <li class="case-retail-flow-step case-flow-node">Diseño desde cero</li>
+            <li class="case-retail-flow-step case-flow-node">Presentación al cliente</li>
+            <li class="case-retail-flow-step case-retail-flow-decision case-flow-node">
+              ¿Aprobado?
+              <div class="case-retail-flow-loop">
+                <span class="case-retail-flow-no">No</span>
+                <div class="case-flow-node case-retail-flow-cost">
+                  Cambios y ajustes
+                  <span>Volver a Diseño desde cero</span>
+                </div>
+              </div>
+              <div class="case-retail-flow-yes">Sí</div>
+            </li>
+            <li class="case-retail-flow-step case-flow-node">Entrega final</li>
+            <li class="case-retail-flow-step case-flow-node case-retail-flow-cost">Inversión por cliente</li>
+          </ol>
+          <figcaption id="retail-flujo-original-nota">Este proceso debía repetirse íntegramente con cada nuevo cliente de RetailSystem.</figcaption>
+        </figure>
+      </section>
+
+      <section class="case-template-step" id="solucion" aria-labelledby="solucion-titulo">
+        <header class="chapter-head">
+          <h3 class="case-template-step-title" id="solucion-titulo">La solución</h3>
+          <div class="case-text">
+            <p>Propuse desarrollar un sistema interno de plantillas para Shopify, construido a partir de componentes reutilizables y estructuras de página previamente diseñadas.</p>
+            <p>El sistema permitía intercambiar logotipos, colores, fotografías, contenidos y catálogos de productos, manteniendo una base funcional común. De esta manera, el equipo podía concentrar sus esfuerzos en las particularidades de cada marca, evitando repetir decisiones de diseño que ya estaban resueltas.</p>
+            <p>Además de dirigir el diseño del sistema, trabajé junto al equipo de RetailSystem para incorporarlo a su metodología de trabajo y facilitar su utilización en futuros proyectos.</p>
+          </div>
+        </header>
+        <figure class="case-figure case-stores-figure">
+          <img src="assets/retailsystem/the-bed-post.webp" width="1672" height="941" alt="Portada de The Bed Post rodeada de módulos de navegación, selección de color, tarjeta de producto y botones de compra" loading="lazy" decoding="async">
+          <figcaption>Montaje de la plantilla aplicada a The Bed Post, con sus componentes de navegación y compra.</figcaption>
+        </figure>
+      </section>
+
+      <section class="case-template-step" id="entrega" aria-labelledby="entrega-titulo">
+        <header class="chapter-head">
+          <h3 class="case-template-step-title" id="entrega-titulo">El resultado</h3>
+          <div class="case-text">
+            <p>RetailSystem pudo replicar el sistema en diferentes comercios, entre ellos The Bed Post, Home Centre Direct, M6 Beds y Better Bedding.</p>
+            <p>La inversión inicial en diseño se convirtió en un recurso reutilizable para la empresa, reduciendo las horas necesarias para preparar nuevas tiendas y el costo asociado a ofrecerlas como parte de su estrategia comercial.</p>
+            <p>El equipo adquirió mayor autonomía para responder a nuevos pedidos, conservando la posibilidad de desarrollar soluciones específicas cuando un cliente lo requería.</p>
+          </div>
+        </header>
+        <figure class="case-retail-flow case-retail-flow-template" aria-labelledby="retail-flujo-plantilla" aria-describedby="retail-flujo-plantilla-duracion retail-flujo-plantilla-nota">
+          <h4 class="case-subheading" id="retail-flujo-plantilla">El proceso con la plantilla</h4>
+          <p class="case-retail-flow-duration" id="retail-flujo-plantilla-duracion"><strong>Una semana</strong> por cliente, con pocas horas de trabajo.</p>
+          <ol class="case-retail-flow-map" role="list">
+            <li class="case-retail-flow-step case-flow-node">Nuevo cliente</li>
+            <li class="case-retail-flow-step case-flow-node case-retail-flow-emphasis">Plantilla existente</li>
+            <li class="case-retail-flow-step case-flow-node">Personalización de marca y catálogo</li>
+            <li class="case-retail-flow-step case-retail-flow-decision case-flow-node">
+              ¿Aprobado?
+              <div class="case-retail-flow-loop">
+                <span class="case-retail-flow-no">No</span>
+                <div class="case-flow-node">
+                  Ajustes puntuales
+                  <span>Volver a Personalización de marca y catálogo</span>
+                </div>
+              </div>
+              <div class="case-retail-flow-yes">Sí</div>
+            </li>
+            <li class="case-retail-flow-step case-flow-node">Entrega final</li>
+            <li class="case-retail-flow-step case-flow-node case-retail-flow-emphasis">Menor inversión por cliente</li>
+          </ol>
+          <figcaption id="retail-flujo-plantilla-nota">Las decisiones estructurales de diseño ya estaban resueltas. El trabajo se concentraba en personalizar la tienda.</figcaption>
+        </figure>
+        <figure class="case-figure case-stores-figure" id="tiendas">
+          <img src="assets/retailsystem/tiendas.webp" width="1448" height="1086" alt="Cuatro portadas de tiendas en ventanas de navegador: The Bed Post, Home Centre Direct, M6 Beds y Better Bedding" loading="lazy" decoding="async">
+          <figcaption>Mockups de cuatro tiendas basados en los diseños de Sketch del proyecto, con fotografías y textos adaptados para el portfolio.</figcaption>
+        </figure>
+      </section>
+    </section>
+
+    <section class="section" id="iroka" data-section-theme="paper" aria-labelledby="iroka-titulo">
+      <header class="chapter-head">
+        <p class="chapter-kicker meta">Cliente de RetailSystem · 2021–2022</p>
+        <h2 class="section-title" id="iroka-titulo">Iroka Interiors</h2>
+        <div class="case-text">
+          <p>Iroka fue uno de los proyectos más amplios que abordamos dentro de RetailSystem. La marca combinaba la venta de mobiliario y objetos para el hogar con servicios de diseño de interiores, cocinas, cortinas y revestimientos. El sitio necesitaba presentar ambas facetas de manera coherente con una identidad visual sobria y cuidada.</p>
+          <p>Desde mi rol de dirección de diseño en 1950Labs, trabajé junto al equipo en una propuesta en la que la fotografía, el espacio en blanco y la jerarquía de contenidos ayudaran a trasladar la experiencia de un showroom al entorno digital. La home reunía las distintas líneas del negocio. Las páginas de servicios daban espacio a los proyectos y a la consulta personalizada. El catálogo y las fichas de producto resolvían la exploración y la compra.</p>
+          <p>El trabajo contó con seguimiento en el tablero de WebSystem Shopify Design desde noviembre de 2021 y una revisión de diseño convocada por RetailSystem en marzo de 2022.</p>
+        </div>
+      </header>
+
+      <figure class="case-figure">
+        <img src="assets/retailsystem/iroka/01-portada.webp" width="1672" height="941" alt="La portada, el catálogo de sofás y las páginas de servicios y equipo de Iroka en un ambiente de interiorismo" loading="lazy" decoding="async">
+        <figcaption>Mockup editorial de la propuesta de sitio web para Iroka Interiors.</figcaption>
+      </figure>
+
+      <div class="editorial-grid case-iroka-gallery">
+        <article>
+          <img src="assets/retailsystem/iroka/03-home-patio.webp" width="1254" height="1254" alt="Portada de Iroka abierta en una laptop sobre una mesa de patio" loading="lazy" decoding="async">
+          <h3>La portada</h3>
+          <p>La fotografía de un salón abre el sitio. Desde ahí, la portada conecta la tienda con los servicios, los proyectos recientes y los productos destacados.</p>
+        </article>
+        <article>
+          <img src="assets/retailsystem/iroka/04-designer-kitchen-lifestyle.webp" width="1122" height="1402" alt="Página de diseño de cocinas de Iroka abierta en una laptop" loading="lazy" decoding="async">
+          <h3>Servicios de interiorismo</h3>
+          <p>Las páginas de cocinas y cortinas muestran proyectos, estilos y materiales para explorar antes de reservar una consulta con el equipo de Iroka.</p>
+        </article>
+        <article>
+          <img src="assets/retailsystem/iroka/05-sofa-laptop.webp" width="1254" height="1254" alt="Ficha de un sofá verde con galería, precio y selector de tejido en una laptop" loading="lazy" decoding="async">
+          <h3>La experiencia de compra</h3>
+          <p>El catálogo permite filtrar sofás por tipo y número de plazas. La ficha reúne fotos, precio y plazo de entrega, y permite elegir el tejido antes de añadir el producto al carrito.</p>
+        </article>
+      </div>
+
+      <figure class="case-figure">
+        <img src="assets/retailsystem/iroka/02-composicion-frontal.webp" width="1672" height="941" alt="Composición con la portada, las páginas de cocinas y cortinas, el equipo de Iroka y el catálogo de sofás" loading="lazy" decoding="async">
+        <figcaption>Vista de conjunto de la tienda, los servicios, los proyectos y la página del equipo.</figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <h2>Más proyectos</h2>
+        <a class="footer-link" href="index.html#proyectos">Ver el portfolio</a>
+      </div>
+      <div class="footer-end meta">
+        <span>Leandro Fernández</span>
+        <a href="https://www.linkedin.com/in/leandrofernandezuiux">LinkedIn</a>
+        <a href="#inicio">Volver al inicio</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
