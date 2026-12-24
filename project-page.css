@@ -1153,3 +1153,69 @@
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+/* Librería América Latina */
+.libreria-america-latina-case .case-subtitle { text-wrap: balance; }
+.bookshop-archive {
+  display: grid;
+  grid-template-columns: 324fr 437fr;
+  gap: clamp(.6rem, 2vw, 1.75rem);
+  max-width: 40rem;
+}
+
+.bookshop-credit {
+  margin-top: .8rem;
+  font-size: .875rem;
+  color: var(--page-muted);
+}
+
+.bookshop-plates, .bookshop-applications {
+  display: grid;
+  max-width: 62rem;
+  margin-inline: auto;
+  gap: clamp(1rem, 2.5vw, 2rem);
+}
+
+.bookshop-type, .bookshop-detail, .bookshop-signature {
+  margin-top: clamp(2.5rem, 6vw, 6rem);
+}
+
+.bookshop-colors {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(.5rem, 2vw, 1.75rem);
+}
+
+.bookshop-applications {
+  grid-template-columns: minmax(0, 1.502fr) minmax(0, .776fr);
+  align-items: center;
+}
+
+.bookshop-applications + .bookshop-applications {
+  grid-template-columns: minmax(0, .688fr) minmax(0, 1.254fr);
+  margin-top: clamp(1rem, 2.5vw, 2rem);
+}
+
+.bookshop-detail {
+  display: grid;
+  grid-template-columns: minmax(0, 12.5rem) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(1.5rem, 5vw, 5rem);
+  max-width: 57rem;
+  margin-inline: auto;
+}
+
+.bookshop-signature {
+  display: grid;
+  place-items: center;
+  padding: clamp(3rem, 7vw, 7rem);
+  background: #970c24;
+}
+
+.bookshop-signature figure { width: clamp(9rem, 23vw, 21rem); }
+
+@media (max-width: 700px) {
+  .bookshop-applications, .bookshop-applications + .bookshop-applications,
+  .bookshop-detail { grid-template-columns: 1fr; }
+  .bookshop-detail figure { width: 8rem; }
+}
