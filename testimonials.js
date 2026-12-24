@@ -3,18 +3,12 @@ const quotes = testimonials.querySelector('.testimonials-quotes');
 const slides = [...quotes.querySelectorAll('.testimonial')];
 const controls = testimonials.querySelector('.testimonials-controls');
 const progress = controls.querySelector('.testimonials-progress');
-const toggle = controls.querySelector('[data-testimonial-action="toggle"]');
-const motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
 const rotationDelay = 10000;
 
 let currentGroup = 0;
 let columns = 1;
 let groupCount = slides.length;
 let timer;
-let playing = !motionPreference.matches;
-let inView = false;
-let hovering = false;
-let focusPaused = false;
 
 function showMessageGroup(group) {
   currentGroup = (group + groupCount) % groupCount;
@@ -47,60 +41,20 @@ function updateMessageLayout() {
 
 function scheduleRotation() {
   clearTimeout(timer);
-  const rotating = playing && inView && !hovering && !focusPaused && !document.hidden;
-  quotes.setAttribute('aria-live', playing && !focusPaused ? 'off' : 'polite');
-  toggle.toggleAttribute('data-paused', !playing);
-  toggle.setAttribute('aria-label', playing ? 'Pausar testimonios' : 'Reproducir testimonios');
-
-  if (rotating) {
-    timer = setTimeout(() => {
-      showMessageGroup(currentGroup + 1);
-      scheduleRotation();
-    }, rotationDelay);
-  }
+  if (document.hidden) return;
+  timer = setTimeout(() => {
+    showMessageGroup(currentGroup + 1);
+    scheduleRotation();
+  }, rotationDelay);
 }
 
 controls.addEventListener('click', (event) => {
   const action = event.target.closest('button')?.dataset.testimonialAction;
-
-  switch (action) {
-    case 'previous':
-    case 'next':
-      playing = false;
-      scheduleRotation();
-      showMessageGroup(currentGroup + (action === 'next' ? 1 : -1));
-      break;
-    case 'toggle':
-      playing = !playing;
-      focusPaused = false;
-      scheduleRotation();
-      break;
-  }
+  if (action !== 'previous' && action !== 'next') return;
+  showMessageGroup(currentGroup + (action === 'next' ? 1 : -1));
+  scheduleRotation();
 });
 
-quotes.addEventListener('pointerenter', (event) => {
-  if (event.pointerType === 'touch') return;
-  hovering = true;
-  scheduleRotation();
-});
-quotes.addEventListener('pointerleave', () => {
-  hovering = false;
-  scheduleRotation();
-});
-testimonials.addEventListener('focusin', (event) => {
-  if (testimonials.contains(event.relatedTarget)) return;
-  focusPaused = true;
-  scheduleRotation();
-});
-testimonials.addEventListener('focusout', (event) => {
-  if (testimonials.contains(event.relatedTarget)) return;
-  focusPaused = false;
-  scheduleRotation();
-});
-motionPreference.addEventListener('change', (event) => {
-  if (event.matches) playing = false;
-  scheduleRotation();
-});
 document.addEventListener('visibilitychange', scheduleRotation);
 
 updateMessageLayout();
@@ -109,7 +63,5 @@ controls.hidden = false;
 new ResizeObserver(updateMessageLayout).observe(quotes);
 
 new IntersectionObserver(([entry]) => {
-  inView = entry.intersectionRatio >= 0.5;
-  testimonials.toggleAttribute('data-in-view', inView);
-  scheduleRotation();
-}, { threshold: 0.5 }).observe(testimonials);
+  testimonials.toggleAttribute('data-in-view', entry.isIntersecting);
+}).observe(testimonials);

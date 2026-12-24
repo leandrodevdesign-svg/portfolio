@@ -4,9 +4,22 @@
   let index = 0;
   let timer;
 
-  function typePhrase() {
+  function nextPhrase() {
+    phrases[index].setAttribute('aria-hidden', 'true');
+    index = (index + 1) % phrases.length;
+    showPhrase();
+  }
+
+  function showPhrase() {
     const phrase = phrases[index];
     const text = phrase.textContent;
+    if (motion.matches) {
+      phrase.textContent = text;
+      phrase.removeAttribute('aria-hidden');
+      timer = setTimeout(nextPhrase, 4000);
+      return;
+    }
+
     const typed = document.createElement('span');
     const pending = document.createElement('span');
     typed.className = 'typing';
@@ -27,11 +40,7 @@
       }
 
       phrase.textContent = text;
-      timer = setTimeout(() => {
-        phrase.setAttribute('aria-hidden', 'true');
-        index = (index + 1) % phrases.length;
-        typePhrase();
-      }, 2400);
+      timer = setTimeout(nextPhrase, 2400);
     }
 
     tick();
@@ -39,13 +48,11 @@
 
   function updateMotion() {
     clearTimeout(timer);
-    const phrase = phrases[index];
     if (motion.matches) {
-      phrase.textContent = phrase.textContent;
-      phrase.removeAttribute('aria-hidden');
+      showPhrase();
     } else {
-      phrase.setAttribute('aria-hidden', 'true');
-      timer = setTimeout(typePhrase, 450);
+      phrases[index].setAttribute('aria-hidden', 'true');
+      timer = setTimeout(showPhrase, 450);
     }
   }
 
